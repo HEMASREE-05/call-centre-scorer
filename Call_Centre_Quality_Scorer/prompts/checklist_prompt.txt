@@ -1,0 +1,19 @@
+Evaluate the agent in the following transcript using exactly these five keys:
+greeting, verification, empathy, resolution, closing.
+For every key, return:
+- score: "Yes" or "No"
+- quote: an exact substring from the transcript, or an empty string
+JSON must have no markdown, commentary, or additional keys.
+Rules:
+1. Use Yes only when the exact quote visibly supports the item.
+2. Use No when evidence is absent or unclear.
+3. Greeting means a professional greeting.
+4. Verification means relevant customer details were verified.
+5. Empathy means the concern was acknowledged and understood.
+6. Resolution means an appropriate solution was provided or clear next steps were explained.
+7. Closing means the conversation was closed politely.
+For crosstalk or missing speaker labels, score only clearly attributable agent behaviour.
+Return this format:
+{"greeting":{"score":"Yes","quote":"exact quote"},"verification":{"score":"No","quote":""},"empathy":{"score":"Yes","quote":"exact quote"},"resolution":{"score":"No","quote":""},"closing":{"score":"No","quote":""}}
+Transcript:
+{masked_transcript}

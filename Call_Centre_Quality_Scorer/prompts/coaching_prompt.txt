@@ -1,0 +1,10 @@
+Provide exactly one useful coaching tip for this call.
+Base the tip only on the transcript and the validated checklist results below.
+Give short, practical, constructive feedback that could improve customer service.
+If the agent performed well, suggest one action to maintain quality.
+Do not mention discipline or create unsupported assumptions.
+The tip must be one plain sentence.
+Validated checklist:
+{checklist_json}
+Transcript:
+{masked_transcript}

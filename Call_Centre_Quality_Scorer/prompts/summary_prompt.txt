@@ -1,0 +1,12 @@
+Summarise this customer service call in exactly three bullet points.
+Use this exact structure and nothing else:
+- Issue: ...
+- Action: ...
+- Outcome: ...
+Rules:
+1. Use only facts stated in the transcript.
+2. Do not invent statements or actions.
+3. If the final outcome is unknown or unresolved, say that explicitly.
+4. Keep each bullet short and meaningful.
+Transcript:
+{masked_transcript}
